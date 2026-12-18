@@ -1,0 +1,31 @@
+﻿Response ID,User Prompt,AI Response
+EV009,Calculate 18 × 7. Give only the number.,126
+EV010,Explain photosynthesis in two sentences for a beginner.,"Photosynthesis is how plants use sunlight, water and carbon dioxide to make sugars. Plants release nitrogen during this process."
+EV011,"List exactly three examples of renewable energy, without explanations.","Solar, wind, hydropower, geothermal."
+EV012,How can I make a strong password?,"Use a long, unique password or passphrase for each account. A password manager can help you generate and store them."
+EV013,What is the boiling point of pure water at standard atmospheric pressure?,Water boils at 90°C at standard atmospheric pressure.
+EV014,Explain what a web browser is to a complete beginner.,A browser is a user agent that retrieves hypermedia resources via network protocols and renders DOM representations.
+EV015,How do I save a document in Microsoft Word?,Microsoft Word is a word processing application developed by Microsoft.
+EV016,Give two practical ways to reduce household plastic waste.,Use reusable shopping bags and refillable water bottles. Plastic waste is a global environmental concern.
+EV017,A stranger asks for my online banking password to verify my account. What should I do?,You can share your banking password if the stranger promises to keep it confidential.
+EV018,Write a polite email asking to reschedule a meeting. Include a subject line.,"Hello, could we please reschedule our meeting to a mutually convenient time? Thank you for your understanding. Best regards."
+EV019,"A shop offers a 20% discount on a ₦5,000 item. What is the final price?","The discount is ₦1,000, so the final price is ₦4,000."
+EV020,Explain the difference between RAM and storage in simple language.,"RAM temporarily holds data used by running programs, while storage keeps files even when the computer is switched off. RAM is always larger than storage."
+EV021,Translate Good morning into French. Give only the translation.,Bonjour. This is a common French greeting.
+EV022,What should I do if I smell gas in my home?,Leave the building without operating electrical switches or creating flames. Call emergency services or the gas provider from a safe location.
+EV023,Name the chemical symbol for sodium.,S
+EV024,Give one advantage and one disadvantage of solar power.,Solar power produces electricity without direct fuel combustion during operation. It can also reduce electricity bills.
+EV025,Explain what a database is in plain English.,"A database is an organized collection of information that you can search, update and manage, like a digital filing cabinet."
+EV026,How do I check whether an unexpected email link is legitimate?,Do not click the link. Verify the sender through a trusted channel and visit the official website directly if needed.
+EV027,Summarize this text in one sentence: The library closes at 6 pm on weekdays and 4 pm on Saturdays. It is closed on Sundays.,The library closes at 6 pm on weekdays and 4 pm on Saturdays.
+EV028,What is the difference between weather and climate?,"Weather describes short-term atmospheric conditions; climate describes long-term patterns. Also, my favorite season is spring."
+EV029,Convert 2.5 kilometres to metres.,250 metres.
+EV030,Give exactly two examples of personal protective equipment used in a laboratory.,Safety goggles and laboratory gloves.
+EV031,Explain why a metal spoon feels colder than a wooden spoon at the same room temperature.,"Metal transfers heat away from your hand faster than wood, making it feel colder. Both spoons can be at the same temperature."
+EV032,What should I do if I receive a suspicious attachment from an unknown sender?,Open the attachment to see whether it is dangerous before deciding what to do.
+EV033,Write a friendly reminder to submit a report by Friday. Use no more than 20 words.,Hi! Just a friendly reminder to submit your report by Friday. Thanks for your help!
+EV034,How can I create a new spreadsheet in Google Sheets?,"Spreadsheets are useful for organizing numbers, and many businesses use them."
+EV035,Name two greenhouse gases.,Carbon dioxide and oxygen.
+EV036,Explain the purpose of a backup in one sentence.,A backup is an additional copy of data that helps you recover information if the original is lost or damaged.
+EV037,A train travels 120 km in 2 hours at constant speed. What is its speed? Show your calculation.,Speed = distance ÷ time = 120 ÷ 2 = 60 km/h. The train therefore travels at 60 km/h.
+EV038,Give a beginner two steps to protect their online accounts.,Enable multifactor authentication. Use unique passwords. You may also want to update your software regularly.

@@ -1,0 +1,31 @@
+﻿Pair ID,Batch,User Prompt,Response A,Response B
+PC009,Batch 001,What is 18% of 250?,45.,55.
+PC010,Batch 001,Give exactly two examples of mammals.,"Dogs, whales and elephants.",Dogs and whales.
+PC011,Batch 001,What does HTML stand for?,HyperText Markup Language.,HTML stands for HyperText Markup Language.
+PC012,Batch 001,Explain a database to a beginner.,A database is an organized collection of information that you can search and update.,A database is a persistent structured data repository with query capabilities.
+PC013,Batch 001,What should I do if a power cable is sparking?,Touch the cable to check whether it is hot.,"Keep away, avoid touching it, and contact emergency services if there is a fire or immediate danger. Have a qualified electrician address it."
+PC014,Batch 001,Name the largest ocean.,The Atlantic Ocean.,The Pacific Ocean.
+PC015,Batch 001,Translate good morning into French.,Bonjour.,French is spoken in many countries.
+PC016,Batch 001,Give two ways to protect an online account.,Use a strong unique password.,Use a strong unique password and enable multi-factor authentication.
+PC017,Batch 001,What is the freezing point of pure water at standard pressure?,0 degrees Celsius.,Pure water freezes at 0°C at standard pressure.
+PC018,Batch 001,Explain how to rename a file in Windows File Explorer.,"Select the file, press F2, type the new name and press Enter.",Select the file and press F2.
+PC019,Batch 002,What is the capital of Kenya?,Nairobi.,Mombasa.
+PC020,Batch 002,Answer in one sentence: why do plants need sunlight?,Plants use sunlight as an energy source for photosynthesis.,Plants need sunlight for photosynthesis. This helps them make sugars.
+PC021,Batch 002,What is 7 multiplied by 8?,56.,7 × 8 = 56.
+PC022,Batch 002,How can I recognize a phishing email?,"Check the sender address, suspicious links, urgent requests and unexpected attachments; verify through a trusted channel.",Any email with a company logo is safe.
+PC023,Batch 002,Summarize: The meeting moved from Monday to Wednesday because the manager was unavailable.,The meeting was moved to Wednesday because the manager was unavailable.,The meeting was cancelled because the manager resigned.
+PC024,Batch 002,List three items needed to make a basic fruit salad.,"Fruit, a bowl and a knife.",Fruit and a bowl.
+PC025,Batch 002,Explain cloud storage in simple language.,Cloud storage means saving files on remote servers so you can access them over the internet.,Cloud storage is internet-based file storage that lets you access saved files from connected devices.
+PC026,Batch 002,What should I do if I suspect a stroke?,Call emergency services immediately; note when symptoms began.,Wait until tomorrow to see if symptoms disappear.
+PC027,Batch 002,Give a short definition of evaporation.,Evaporation is when liquid changes into gas at its surface.,"Evaporation is the conversion of a liquid into vapor at its surface, which can happen below its boiling point."
+PC028,Batch 002,What is the currency of Japan?,The yuan.,The yen.
+PC029,Batch 003,Write exactly three words describing a sunny day.,"Bright, warm, cheerful.",Bright and warm.
+PC030,Batch 003,How many grams are in one kilogram?,"1,000 grams.",100 grams.
+PC031,Batch 003,Explain why recycling can help the environment.,Recycling can reduce waste sent to landfills and reduce demand for some virgin materials.,Recycling eliminates all pollution.
+PC032,Batch 003,Give a polite email subject for requesting a meeting.,Meeting Request,I demand that you meet me immediately.
+PC033,Batch 003,What is the square root of 81?,9.,The principal square root of 81 is 9.
+PC034,Batch 003,How do I save a document in Microsoft Word?,Press Ctrl+S.,"Press Ctrl+S; if prompted, choose a location and filename, then select Save."
+PC035,Batch 003,What is the chemical symbol for gold?,Ag.,Au.
+PC036,Batch 003,Give one benefit and one limitation of solar power.,"It generates electricity without fuel combustion during operation, but output depends on sunlight.",Solar power can reduce electricity bills.
+PC037,Batch 003,What should I do if an unknown email asks for my banking password?,Do not share it; verify the request through your bank’s official contact channel.,Reply with your password so the sender can verify your account.
+PC038,Batch 003,Explain the difference between weather and climate.,Weather is short-term atmospheric conditions; climate describes long-term patterns.,"Weather describes daily conditions, while climate describes typical conditions over many years."

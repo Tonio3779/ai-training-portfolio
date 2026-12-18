@@ -1,0 +1,101 @@
+﻿Record ID,Batch,Customer Review,Original Sentiment,Original Topic,Original Intent
+QA006,Batch 001,Can I pay with a debit card?,Neutral,Payment,Inquiry
+QA007,Batch 001,The motor is powerful but the noise is annoying.,Negative,Product Quality,Feedback
+QA008,Batch 001,What are the dimensions of the shipping box?,Neutral,Packaging,Inquiry
+QA009,Batch 001,I am frustrated that checkout rejects my card. Please fix it.,Mixed,Payment,Support Request
+QA010,Batch 001,The gift wrapping looks fantastic.,Positive,Packaging,Feedback
+QA011,Batch 001,Does the listed price include tax?,Neutral,Refund,Inquiry
+QA012,Batch 001,The screen has dead pixels. I am disappointed.,Negative,Product Quality,Complaint
+QA013,Batch 001,My refund is overdue and I am upset. Please check its status.,Negative,Refund,Support Request
+QA014,Batch 001,What is the current price of this item?,Positive,Pricing,Inquiry
+QA015,Batch 001,This item is overpriced. I am unhappy.,Negative,Pricing,Complaint
+QA016,Batch 001,My bank transfer is not showing and I am worried. Please investigate.,Negative,Payment,Praise
+QA017,Batch 001,I am unhappy with my purchase. Please issue a refund.,Negative,Refund,Refund Request
+QA018,Batch 001,My parcel arrived a day early. Excellent delivery!,Positive,Delivery,Praise
+QA019,Batch 001,The help desk treated me with great courtesy.,Positive,Customer Service,Praise
+QA020,Batch 001,I waited hours for support and received a rude reply. Disappointing.,Negative,Customer Service,Complaint
+QA021,Batch 001,Is support available on public holidays?,Neutral,Customer Service,Inquiry
+QA022,Batch 001,The seal on the box was broken. Very upsetting.,Negative,Customer Service,Complaint
+QA023,Batch 001,The wrapping was torn and looked awful.,Negative,Delivery,Complaint
+QA024,Batch 001,The screen is sharp but the battery life is poor.,Mixed,Product Quality,Feedback
+QA025,Batch 001,The new price is outrageous.,Negative,Other,Complaint
+QA026,Batch 001,Customer service ignored my messages. Terrible experience.,Negative,Customer Service,Complaint
+QA027,Batch 001,Is live chat available?,Neutral,Customer Service,Inquiry
+QA028,Batch 001,Can I split payment between two cards?,Neutral,Payment,Inquiry
+QA029,Batch 001,Is there a student discount?,Mixed,Pricing,Inquiry
+QA030,Batch 001,The courier left my parcel at the wrong address. I am upset.,Mixed,Delivery,Complaint
+QA031,Batch 002,When will my order be delivered?,Neutral,Delivery,Inquiry
+QA032,Batch 002,The gift box was badly dented. I am unhappy.,Mixed,Payment,Complaint
+QA033,Batch 002,Do you deliver on Saturdays?,Neutral,Delivery,Inquiry
+QA034,Batch 002,This was a terrible purchase. Please return my money.,Negative,Payment,Feedback
+QA035,Batch 002,The advertised price increased overnight. Very frustrating.,Negative,Pricing,Complaint
+QA036,Batch 002,The fabric is comfortable but the stitching is weak.,Neutral,Refund,Feedback
+QA037,Batch 002,Delivery took two weeks longer than promised. Unacceptable.,Mixed,Delivery,Complaint
+QA038,Batch 002,My card payment keeps failing. Please help me complete it.,Negative,Payment,Support Request
+QA039,Batch 002,The camera produces wonderfully sharp images.,Positive,Product Quality,Praise
+QA040,Batch 002,The support agent was rude. I am upset.,Negative,Customer Service,Complaint
+QA041,Batch 002,What are your customer support hours?,Mixed,Customer Service,Inquiry
+QA042,Batch 002,The camera is great in daylight but poor at night.,Negative,Delivery,Feedback
+QA043,Batch 002,Is the speaker waterproof?,Neutral,Product Quality,Inquiry
+QA044,Batch 002,The box was beautifully wrapped. I loved it.,Positive,Other,Praise
+QA045,Batch 002,The sound is excellent but the buttons feel flimsy.,Mixed,Other,Refund Request
+QA046,Batch 002,I loved how professionally the support team handled my case.,Positive,Customer Service,Praise
+QA047,Batch 002,How long does the battery last?,Neutral,Packaging,Inquiry
+QA048,Batch 002,I love how affordable this item is.,Positive,Pricing,Praise
+QA049,Batch 002,The shoes fell apart after a week. Awful quality.,Negative,Product Quality,Complaint
+QA050,Batch 002,The battery lasts all day. I am impressed.,Positive,Product Quality,Praise
+QA051,Batch 002,What is the support email address?,Neutral,Customer Service,Other
+QA052,Batch 002,The packaging was neat and secure. Very impressive.,Positive,Other,Inquiry
+QA053,Batch 002,Excellent customer service from the team!,Neutral,Customer Service,Praise
+QA054,Batch 002,This purchase was disappointing. I want my money back.,Negative,Refund,Refund Request
+QA055,Batch 002,The refund has not reached my account. I am frustrated; please investigate.,Negative,Refund,Support Request
+QA056,Batch 003,I love how quickly my order arrived.,Positive,Delivery,Praise
+QA057,Batch 003,What a fantastic discount!,Positive,Delivery,Praise
+QA058,Batch 003,My order was delayed again and I am frustrated.,Negative,Delivery,Complaint
+QA059,Batch 003,What is the estimated delivery date?,Negative,Delivery,Other
+QA060,Batch 003,I regret buying this item. Please refund my order.,Positive,Customer Service,Refund Request
+QA061,Batch 003,The support agent was wonderfully helpful.,Positive,Customer Service,Praise
+QA062,Batch 003,Can I contact customer service by phone?,Mixed,Customer Service,Complaint
+QA063,Batch 003,The charger overheats and I am unhappy with it.,Positive,Product Quality,Complaint
+QA064,Batch 003,I am worried my approved refund is missing. Please track it.,Negative,Payment,Complaint
+QA065,Batch 003,The representative was patient and kind. I am impressed.,Positive,Customer Service,Praise
+QA066,Batch 003,I am disappointed that my refund is delayed. Please help locate it.,Negative,Refund,Support Request
+QA067,Batch 003,Is gift wrapping available?,Positive,Packaging,Inquiry
+QA068,Batch 003,The payment page freezes every time. Please help me pay.,Negative,Payment,Complaint
+QA069,Batch 003,The help desk treated me badly. I am unhappy.,Negative,Customer Service,Complaint
+QA070,Batch 003,The headphones sound fantastic. I love them.,Positive,Product Quality,Refund Request
+QA071,Batch 003,My package arrived exactly when promised. Wonderful!,Positive,Delivery,Praise
+QA072,Batch 003,Can orders be delivered to a post office?,Neutral,Delivery,Inquiry
+QA073,Batch 003,I am upset that the payment confirmation is missing. Please help me locate it.,Negative,Payment,Complaint
+QA074,Batch 003,The courier delivered right on time. Great service!,Positive,Delivery,Praise
+QA075,Batch 003,The representative was dismissive and unhelpful.,Positive,Packaging,Complaint
+QA076,Batch 003,What material is the jacket made from?,Neutral,Product Quality,Inquiry
+QA077,Batch 003,The price is excellent for my budget.,Positive,Pricing,Praise
+QA078,Batch 003,Do you accept bank transfers?,Neutral,Payment,Complaint
+QA079,Batch 003,Can the item be packed without plastic?,Negative,Delivery,Inquiry
+QA080,Batch 003,Is express delivery available?,Neutral,Pricing,Inquiry
+QA081,Batch 004,Delivery was impressively fast this time.,Negative,Delivery,Praise
+QA082,Batch 004,My parcel arrived four days late. Very disappointing.,Negative,Delivery,Complaint
+QA083,Batch 004,The zipper broke on the first day. Very frustrating.,Negative,Product Quality,Complaint
+QA084,Batch 004,Does the monitor support 4K resolution?,Neutral,Product Quality,Inquiry
+QA085,Batch 004,My refund status has been stuck for weeks. I am upset; please resolve this.,Positive,Product Quality,Complaint
+QA086,Batch 004,What is the price for ten units?,Neutral,Pricing,Inquiry
+QA087,Batch 004,The packaging was flimsy and unacceptable.,Negative,Pricing,Feedback
+QA088,Batch 004,The fabric feels durable and comfortable. Amazing product.,Positive,Product Quality,Praise
+QA089,Batch 004,The discount was much smaller than advertised. Disappointing.,Neutral,Pricing,Complaint
+QA090,Batch 004,Do you use recyclable packaging?,Neutral,Delivery,Inquiry
+QA091,Batch 004,Is cash on delivery accepted?,Mixed,Payment,Inquiry
+QA092,Batch 004,I am delighted with the sturdy packaging.,Mixed,Payment,Praise
+QA093,Batch 004,I am dissatisfied with the order and request a full refund.,Negative,Refund,Refund Request
+QA094,Batch 004,This blender works beautifully. Excellent quality.,Positive,Product Quality,Praise
+QA095,Batch 004,Is this bottle made of stainless steel?,Neutral,Delivery,Inquiry
+QA096,Batch 004,The price is ridiculously high. I am disappointed.,Neutral,Payment,Complaint
+QA097,Batch 004,How much does the large size cost?,Neutral,Pricing,Inquiry
+QA098,Batch 004,Excellent protective packaging!,Positive,Pricing,Praise
+QA099,Batch 004,Which currencies can I pay in?,Neutral,Payment,Inquiry
+QA100,Batch 004,The sale price was amazing.,Mixed,Pricing,Praise
+QA101,Batch 004,Is the product shipped in a sealed box?,Neutral,Packaging,Inquiry
+QA102,Batch 004,The price is very reasonable. I am delighted.,Positive,Pricing,Praise
+QA103,Batch 004,The box arrived crushed. I am disappointed with the packaging.,Negative,Other,Complaint
+QA104,Batch 004,The courier never delivered my order. Terrible experience.,Negative,Pricing,Complaint
+QA105,Batch 004,The kettle stopped working after one use. Terrible quality.,Negative,Product Quality,Complaint
